@@ -3,98 +3,178 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aditya Lingawar — Civil and Structural Engineering Portfolio</title>
-<meta name="description" content="Portfolio of Aditya Lingawar, graduate civil and structural engineer (UK): structural design, BIM automation, civil and infrastructure projects.">
-<style>
-  :root { --ink:#1d2733; --muted:#5b6876; --accent:#c8641e; --bg:#f6f4f0; --card:#ffffff; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family: "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
-  .hero { min-height:78vh; display:flex; align-items:flex-end; position:relative; overflow:hidden; color:#fff; }
-  .hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation: drift 24s ease-in-out infinite alternate; }
-  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(10,18,28,.15), rgba(10,18,28,.78)); }
-  .hero .inner { position:relative; z-index:1; padding:7vh 7vw; max-width:900px; }
-  .hero h1 { font-size:clamp(2.2rem, 5vw, 3.8rem); margin:0 0 .3em; letter-spacing:-.02em; }
-  .hero p { font-size:clamp(1rem, 2vw, 1.25rem); margin:0; opacity:.92; }
-  @keyframes drift { from { transform:scale(1.04) translate(0,0); } to { transform:scale(1.12) translate(-2%, -2%); } }
-  main { max-width:1080px; margin:0 auto; padding:7vh 6vw; }
-  h2 { font-size:1.6rem; margin:2.2em 0 .8em; }
-  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:22px; }
-  .card { background:var(--card); border-radius:14px; overflow:hidden; box-shadow:0 6px 24px rgba(20,30,40,.08); transition:transform .3s, box-shadow .3s; text-decoration:none; color:inherit; display:block; }
-  .card:hover { transform:translateY(-6px); box-shadow:0 14px 34px rgba(20,30,40,.16); }
-  .card img { width:100%; height:190px; object-fit:cover; display:block; }
-  .card .body { padding:18px 20px 22px; }
-  .card h3 { margin:0 0 .3em; font-size:1.15rem; }
-  .card p { margin:0; color:var(--muted); font-size:.95rem; }
-  .tag { display:inline-block; font-size:.75rem; font-weight:600; color:var(--accent); text-transform:uppercase; letter-spacing:.06em; margin-bottom:.4em; }
-  .soon { border:2px dashed #cfc8bd; background:transparent; box-shadow:none; display:flex; align-items:center; justify-content:center; min-height:150px; text-align:center; padding:20px; color:var(--muted); }
-  .soon:hover { transform:none; box-shadow:none; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px,1fr)); gap:16px; margin-top:1em; }
-  .stat { background:var(--card); border-radius:12px; padding:18px; text-align:center; }
-  .stat b { display:block; font-size:1.9rem; color:var(--accent); }
-  .reveal { opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease; }
-  .reveal.in { opacity:1; transform:none; }
-  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:5vh 6vw 7vh; }
-  footer a { color:var(--accent); }
-  @media (prefers-reduced-motion: reduce) { .hero img { animation:none; } .reveal { opacity:1; transform:none; transition:none; } }
-</style>
+<title>Aditya Lingawar — Graduate Civil Engineer | Portfolio</title>
+<meta name="description" content="Portfolio of Aditya Lingawar, Graduate Civil Engineer (BEng Hons, GMICE): structural, highways, drainage and geotechnical design projects.">
+<meta property="og:title" content="Aditya Lingawar — Graduate Civil Engineer">
+<meta property="og:description" content="Structural, highways, drainage and geotechnical design portfolio.">
+<meta property="og:image" content="assets/img/Cover_Exterior.png">
+<link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
-<header class="hero">
-  <img src="/NLD-DC-001-Portfolio/assets/images/Cover_Exterior.png" alt="NLD-DC-001 distribution centre model">
-  <div class="inner">
-    <h1>Aditya Lingawar</h1>
-    <p>Graduate civil and structural engineer (UK) — structural design, BIM automation, civil and infrastructure.</p>
-  </div>
+<header class="nav" id="top">
+  <a class="brand" href="#top"><span class="mono">AL</span> Aditya Lingawar</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#featured">Featured</a>
+    <a href="#projects">Projects</a>
+    <a href="#cv">CV</a>
+    <a href="#contact" class="btn-small">Contact</a>
+  </nav>
 </header>
-<main>
-  <section class="reveal">
-    <h2>At a glance</h2>
-    <div class="stats">
-      <div class="stat"><b data-count="22">0</b>projects</div>
-      <div class="stat"><b data-count="11">0</b>university projects</div>
-      <div class="stat"><b data-count="10">0</b>professional projects</div>
-      <div class="stat"><b data-count="1">0</b>featured case study</div>
-    </div>
-  </section>
 
-  <section class="reveal">
-    <h2>Featured project</h2>
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('assets/img/Cover_Exterior.png')"></div>
+  <div class="hero-shade"></div>
+  <div class="hero-content reveal">
+    <div class="portrait" aria-label="Aditya Lingawar">
+      <!-- To use a photo: save it as assets/img/aditya.jpg and replace the span with <img src="assets/img/aditya.jpg" alt="Aditya Lingawar"> -->
+      <span>AL</span>
+    </div>
+    <p class="eyebrow">Graduate Civil Engineer · BEng (Hons) · GMICE</p>
+    <h1>Aditya Lingawar</h1>
+    <p class="lead">Structural, highways, drainage and geotechnical design — from Eurocode hand calculations to automated BIM models.</p>
+    <div class="cta">
+      <a class="btn" href="#featured">View featured project</a>
+      <a class="btn ghost" href="#cv">Curriculum vitae</a>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#about" aria-label="Scroll down"></a>
+</section>
+
+<section id="about" class="section">
+  <div class="wrap two">
+    <div class="reveal">
+      <h2>About</h2>
+      <p>Graduate Civil Engineer with a project portfolio spanning structural building design, highways, drainage/SuDS and geotechnics. Experienced in Eurocode structural design, DMRB highway alignment and SuDS drainage strategy, using AutoCAD, Civil 3D, Revit and Robot Structural Analysis.</p>
+      <p>Graduate Member of the Institution of Civil Engineers, working towards Chartered status, with full right to work in the UK.</p>
+    </div>
+    <div class="stats reveal">
+      <div class="stat"><span class="num" data-count="6">0</span><span class="lbl">Design projects</span></div>
+      <div class="stat"><span class="num" data-count="19">0</span><span class="lbl">Hand checks in the featured project</span></div>
+      <div class="stat"><span class="num" data-count="5">0</span><span class="lbl">Engineering disciplines</span></div>
+      <div class="stat"><span class="num" data-count="8">0</span><span class="lbl">Design software tools</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="featured" class="section dark">
+  <div class="wrap">
+    <p class="eyebrow reveal">Featured project</p>
+    <h2 class="reveal">NLD-DC-001 — Industrial Distribution Centre</h2>
+    <p class="lead reveal">A 5 000 m² precast concrete distribution centre on a real site east of Oundle: structure, foundations, yard, drainage and an automated Revit model — designed, checked and documented end to end.</p>
+    <div class="video-slot reveal" id="walkthrough">
+      <!-- Twinmotion walkthrough: when exported, place the web MP4 at assets/video/nld-dc-001-walkthrough.mp4 and uncomment:
+      <video controls preload="metadata" poster="assets/img/Cover_Exterior.png"><source src="assets/video/nld-dc-001-walkthrough.mp4" type="video/mp4"></video> -->
+      <div class="gallery">
+        <figure><img src="assets/img/Aerial_site.png" alt="Aerial view of the site model"><figcaption>Site model</figcaption></figure>
+        <figure><img src="assets/img/Structural_framework.png" alt="Precast structural frame"><figcaption>Precast frame</figcaption></figure>
+        <figure><img src="assets/img/Loading_dock_and_HGV_yard.png" alt="Loading docks and HGV yard"><figcaption>Docks and yard</figcaption></figure>
+        <figure><img src="assets/img/Foundations_and_reinforcement.png" alt="Pocket foundations and reinforcement"><figcaption>Foundations and rebar</figcaption></figure>
+        <figure><img src="assets/img/NLD-DC-001_structural_analysis_results.png" alt="Structural analysis results"><figcaption>Analysis results</figcaption></figure>
+      </div>
+      <p class="note">Photo-realistic Twinmotion walkthrough coming soon.</p>
+    </div>
+    <div class="facts reveal">
+      <div><b>4 400 m²</b><span>warehouse, 80 x 55 m</span></div>
+      <div><b>8</b><span>raised loading docks</span></div>
+      <div><b>760 m³</b><span>SuDS attenuation pond</span></div>
+      <div><b>2 885</b><span>model elements, IFC4</span></div>
+    </div>
+    <ul class="ticks reveal">
+      <li>Precast cantilever columns in pocket foundations; 19 Eurocode hand checks, own frame solver and Robot Structural Analysis cross-checks</li>
+      <li>Revit 2026 model built by a Python / Revit API pipeline with a zero-warning commit gate and georeferenced IFC</li>
+      <li>Navisworks clash detection, Vehicle Tracking swept paths, BIM execution plan and a 205-item document register</li>
+    </ul>
+    <div class="cta reveal">
+      <a class="btn" href="https://adityalingawar.com/NLD-DC-001-Portfolio/">Open the project site</a>
+      <a class="btn ghost light" href="https://github.com/Adityali1999/NLD-DC-001-Portfolio">Source on GitHub</a>
+    </div>
+    <p class="disclaimer reveal">Portfolio design at LOD 300 — draft, not for construction, not independently verified.</p>
+  </div>
+</section>
+
+<section id="projects" class="section">
+  <div class="wrap">
+    <h2 class="reveal">Projects</h2>
     <div class="cards">
-      <a class="card" href="/NLD-DC-001-Portfolio/">
-        <img src="/NLD-DC-001-Portfolio/assets/images/Structural_framework.png" alt="Precast frame model">
-        <div class="body">
-          <span class="tag">Portfolio design · 2026</span>
-          <h3>NLD-DC-001 Industrial Distribution Centre</h3>
-          <p>5 000 m² precast concrete distribution centre: hand calculations, Robot analysis, automated Revit model, Navisworks coordination, swept paths and drainage. DRAFT, LOD 300.</p>
-        </div>
-      </a>
+      <article class="card reveal">
+        <p class="tag">Structural · Building</p>
+        <h3>Multi-storey residential building</h3>
+        <p>RC and steel frame options for a 6-storey building on a 6 x 8 m grid to Eurocode ULS/SLS. RC beams with moment redistribution and slender columns; the RC scheme gave about 20% lower lateral deflection and was selected.</p>
+        <p class="meta">Anglia Ruskin University · 2025</p>
+      </article>
+      <article class="card reveal">
+        <p class="tag">Highways</p>
+        <h3>Preliminary highway design — DMRB route options</h3>
+        <p>Three DMRB CD 109 route alignments (about 1 500 m) in Civil 3D, with stopping sight distance checks and a 15% earthworks reduction by cut/fill balancing; coordinated drawing package.</p>
+        <p class="meta">Anglia Ruskin University · 2025</p>
+      </article>
+      <article class="card reveal">
+        <p class="tag">Geotechnics · SuDS</p>
+        <h3>Geotechnics and nature-based solutions</h3>
+        <p>SuDS strategy across 16 runoff scenarios resolving a 77% storage shortfall; slope stability in GeoStudio SLOPE/W (FoS 1.33–2.43); retaining wall to EC7 DA1 cutting excavation by 92%.</p>
+        <p class="meta">Anglia Ruskin University · 2025</p>
+      </article>
+      <article class="card reveal">
+        <p class="tag">Flood resilience</p>
+        <h3>Flood mitigation walkway — River Chelmer</h3>
+        <p>Four flood-resilient walkway options assessed; the recommended solution saved 164 t CO₂ (37%) with a £10.4k cost benefit.</p>
+        <p class="meta">Anglia Ruskin University · 2022</p>
+      </article>
+      <article class="card reveal">
+        <p class="tag">Site engineering</p>
+        <h3>Steel bridge — live site build</h3>
+        <p>Site engineering support in a team of 13: steel superstructure assembly through to handover, scheduled with a Gantt chart.</p>
+        <p class="meta">Anglia Ruskin University · 2024</p>
+      </article>
+      <article class="card featured-card reveal">
+        <p class="tag">Structural · Civil · BIM</p>
+        <h3>NLD-DC-001 Industrial distribution centre</h3>
+        <p>Precast warehouse, office, docks, yard and drainage with an automated Revit model and full documentation.</p>
+        <a class="link" href="https://adityalingawar.com/NLD-DC-001-Portfolio/">Project site →</a>
+      </article>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="reveal">
-    <h2>University projects</h2>
-    <div class="cards"><div class="card soon">11 university projects — being added.</div></div>
-  </section>
+<section id="cv" class="section alt">
+  <div class="wrap">
+    <h2 class="reveal">Curriculum vitae</h2>
+    <div class="cv">
+      <div class="reveal">
+        <h3>Experience</h3>
+        <div class="item"><b>Civil Engineering Associate</b><span>DN Consulting Group, UK · Jan 2026 – present</span>
+          <p>Reviewing structural and civil drawings in AutoCAD and Civil 3D; technical support and project documentation for building and infrastructure tasks; engineering data verification and drafting support.</p></div>
+        <div class="item"><b>Student Ambassador</b><span>HEAT, UK · Oct 2023 – 2025</span>
+          <p>Student guidance and Q&amp;A facilitation.</p></div>
+        <h3>Education</h3>
+        <div class="item"><b>BEng (Hons) Civil Engineering</b><span>Anglia Ruskin University, UK · 2022 – 2025</span></div>
+        <div class="item"><b>Diploma in Civil Engineering</b><span>Dharampeth Polytechnic, India · 2019 – 2021</span></div>
+      </div>
+      <div class="reveal">
+        <h3>Skills</h3>
+        <p class="chips"><span>Structural analysis</span><span>FEM 2D/3D</span><span>RC and steel design</span><span>Eurocodes EC2 · EC3 · EC7</span><span>Slope stability</span><span>SuDS drainage design</span><span>Earthworks optimisation</span><span>DMRB</span></p>
+        <h3>Software</h3>
+        <p class="chips"><span>AutoCAD</span><span>Civil 3D</span><span>Revit</span><span>Robot Structural Analysis</span><span>LUSAS</span><span>GeoStudio SLOPE/W</span><span>Navisworks</span><span>Python · Revit API</span></p>
+        <h3>Professional</h3>
+        <p>Graduate Member, Institution of Civil Engineers (ICE), working towards Chartered status. Languages: English, Hindi, Marathi.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-  <section class="reveal">
-    <h2>Professional experience</h2>
-    <div class="cards"><div class="card soon">Professional projects — being added.</div></div>
-  </section>
-</main>
-<footer>
-  © Aditya Lingawar · <a href="https://github.com/Adityali1999">Source on GitHub</a>
-</footer>
-<script>
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    e.target.classList.add('in');
-    e.target.querySelectorAll('[data-count]').forEach(el => {
-      const end = +el.dataset.count; let n = 0; const step = Math.max(1, Math.ceil(end / 30));
-      const t = setInterval(() => { n = Math.min(end, n + step); el.textContent = n; if (n >= end) clearInterval(t); }, 35);
-    });
-    io.unobserve(e.target);
-  }), { threshold: .15 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
-</script>
+<section id="contact" class="section dark contact">
+  <div class="wrap reveal">
+    <h2>Contact</h2>
+    <p class="lead">Open to graduate civil and structural engineering roles in the UK.</p>
+    <div class="cta">
+      <a class="btn" href="mailto:adityalingawar26@gmail.com">adityalingawar26@gmail.com</a>
+      <a class="btn ghost light" href="https://github.com/Adityali1999">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">© 2026 Aditya Lingawar · Project work shown is academic or portfolio design, not for construction.</footer>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
