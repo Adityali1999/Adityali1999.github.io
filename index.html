@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aditya Lingawar — Civil and Structural Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Aditya Lingawar, graduate civil and structural engineer (UK): structural design, BIM automation, civil and infrastructure projects.">
+<style>
+  :root { --ink:#1d2733; --muted:#5b6876; --accent:#c8641e; --bg:#f6f4f0; --card:#ffffff; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: "Segoe UI", Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+  .hero { min-height:78vh; display:flex; align-items:flex-end; position:relative; overflow:hidden; color:#fff; }
+  .hero img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; animation: drift 24s ease-in-out infinite alternate; }
+  .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(10,18,28,.15), rgba(10,18,28,.78)); }
+  .hero .inner { position:relative; z-index:1; padding:7vh 7vw; max-width:900px; }
+  .hero h1 { font-size:clamp(2.2rem, 5vw, 3.8rem); margin:0 0 .3em; letter-spacing:-.02em; }
+  .hero p { font-size:clamp(1rem, 2vw, 1.25rem); margin:0; opacity:.92; }
+  @keyframes drift { from { transform:scale(1.04) translate(0,0); } to { transform:scale(1.12) translate(-2%, -2%); } }
+  main { max-width:1080px; margin:0 auto; padding:7vh 6vw; }
+  h2 { font-size:1.6rem; margin:2.2em 0 .8em; }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:22px; }
+  .card { background:var(--card); border-radius:14px; overflow:hidden; box-shadow:0 6px 24px rgba(20,30,40,.08); transition:transform .3s, box-shadow .3s; text-decoration:none; color:inherit; display:block; }
+  .card:hover { transform:translateY(-6px); box-shadow:0 14px 34px rgba(20,30,40,.16); }
+  .card img { width:100%; height:190px; object-fit:cover; display:block; }
+  .card .body { padding:18px 20px 22px; }
+  .card h3 { margin:0 0 .3em; font-size:1.15rem; }
+  .card p { margin:0; color:var(--muted); font-size:.95rem; }
+  .tag { display:inline-block; font-size:.75rem; font-weight:600; color:var(--accent); text-transform:uppercase; letter-spacing:.06em; margin-bottom:.4em; }
+  .soon { border:2px dashed #cfc8bd; background:transparent; box-shadow:none; display:flex; align-items:center; justify-content:center; min-height:150px; text-align:center; padding:20px; color:var(--muted); }
+  .soon:hover { transform:none; box-shadow:none; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(160px,1fr)); gap:16px; margin-top:1em; }
+  .stat { background:var(--card); border-radius:12px; padding:18px; text-align:center; }
+  .stat b { display:block; font-size:1.9rem; color:var(--accent); }
+  .reveal { opacity:0; transform:translateY(24px); transition:opacity .8s ease, transform .8s ease; }
+  .reveal.in { opacity:1; transform:none; }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; padding:5vh 6vw 7vh; }
+  footer a { color:var(--accent); }
+  @media (prefers-reduced-motion: reduce) { .hero img { animation:none; } .reveal { opacity:1; transform:none; transition:none; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img src="/NLD-DC-001-Portfolio/assets/images/Cover_Exterior.png" alt="NLD-DC-001 distribution centre model">
+  <div class="inner">
+    <h1>Aditya Lingawar</h1>
+    <p>Graduate civil and structural engineer (UK) — structural design, BIM automation, civil and infrastructure.</p>
+  </div>
+</header>
+<main>
+  <section class="reveal">
+    <h2>At a glance</h2>
+    <div class="stats">
+      <div class="stat"><b data-count="22">0</b>projects</div>
+      <div class="stat"><b data-count="11">0</b>university projects</div>
+      <div class="stat"><b data-count="10">0</b>professional projects</div>
+      <div class="stat"><b data-count="1">0</b>featured case study</div>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>Featured project</h2>
+    <div class="cards">
+      <a class="card" href="/NLD-DC-001-Portfolio/">
+        <img src="/NLD-DC-001-Portfolio/assets/images/Structural_framework.png" alt="Precast frame model">
+        <div class="body">
+          <span class="tag">Portfolio design · 2026</span>
+          <h3>NLD-DC-001 Industrial Distribution Centre</h3>
+          <p>5 000 m² precast concrete distribution centre: hand calculations, Robot analysis, automated Revit model, Navisworks coordination, swept paths and drainage. DRAFT, LOD 300.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <h2>University projects</h2>
+    <div class="cards"><div class="card soon">11 university projects — being added.</div></div>
+  </section>
+
+  <section class="reveal">
+    <h2>Professional experience</h2>
+    <div class="cards"><div class="card soon">Professional projects — being added.</div></div>
+  </section>
+</main>
+<footer>
+  © Aditya Lingawar · <a href="https://github.com/Adityali1999">Source on GitHub</a>
+</footer>
+<script>
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in');
+    e.target.querySelectorAll('[data-count]').forEach(el => {
+      const end = +el.dataset.count; let n = 0; const step = Math.max(1, Math.ceil(end / 30));
+      const t = setInterval(() => { n = Math.min(end, n + step); el.textContent = n; if (n >= end) clearInterval(t); }, 35);
+    });
+    io.unobserve(e.target);
+  }), { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
