@@ -99,3 +99,23 @@ h2.sub{font-size:clamp(22px,2.6vw,30px);margin:48px 0 18px;color:var(--navy2)}
 .pgallery a:hover img{transform:scale(1.03)}
 .pgallery figcaption{padding:10px 14px;font-size:14px;color:var(--muted);border-top:1px solid var(--line);flex:1}
 @media (max-width:860px){.ticks.cols{columns:1}.tables{grid-template-columns:1fr}}
+/* project slideshow v6 */
+.slider{outline:none}
+.sl-view{position:relative;overflow:hidden;border-radius:16px;background:#0b1522;border:1px solid var(--line)}
+.sl-track{display:flex;transition:transform .6s cubic-bezier(.4,0,.2,1);touch-action:pan-y}
+.slide{flex:0 0 100%;margin:0;position:relative}
+.slide a{display:block}
+.slide img{display:block;width:100%;height:clamp(260px,58vh,600px);object-fit:contain;background:#0b1522}
+.slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:34px 70px 16px 18px;color:#fff;font-size:15px;background:linear-gradient(180deg,rgba(11,21,34,0),rgba(11,21,34,.88))}
+.sl-num{display:inline-block;margin-right:10px;padding:1px 9px;border-radius:10px;background:var(--accent);color:var(--navy);font-weight:700;font-size:12px}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border:none;border-radius:50%;background:rgba(15,27,43,.6);color:#fff;font-size:30px;line-height:1;cursor:pointer;transition:background .2s}
+.sl-btn:hover,.sl-btn:focus-visible{background:var(--accent);color:var(--navy)}
+.sl-prev{left:12px}.sl-next{right:12px}
+.sl-play{position:absolute;top:12px;right:12px;border:none;border-radius:14px;background:rgba(15,27,43,.6);color:#fff;font-size:11px;padding:5px 10px;cursor:pointer}
+.sl-bar{position:absolute;left:0;right:0;top:0;height:3px;background:rgba(255,255,255,.12)}
+.sl-bar i{display:block;height:100%;width:0;background:var(--accent)}
+.sl-thumbs{display:flex;gap:8px;overflow-x:auto;padding:10px 2px 4px;scroll-behavior:smooth}
+.sl-thumbs button{flex:0 0 auto;width:92px;height:62px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:var(--alt);cursor:pointer;opacity:.55;transition:opacity .2s,border-color .2s}
+.sl-thumbs button img{width:100%;height:100%;object-fit:cover;display:block}
+.sl-thumbs button.on,.sl-thumbs button:hover{opacity:1;border-color:var(--accent)}
+@media (max-width:600px){.sl-btn{width:38px;height:38px;font-size:24px}.slide figcaption{padding:28px 14px 12px;font-size:14px}.sl-thumbs button{width:70px;height:48px}}
