@@ -27,6 +27,19 @@
     nums.forEach(function (n) { io2.observe(n); });
   } else { nums.forEach(count); }
 
+  // home page project rail: arrow buttons scroll by one card
+  document.querySelectorAll('.rail-wrap').forEach(function (w) {
+    var rail = w.querySelector('.rail'), prev = w.querySelector('.rail-prev'), next = w.querySelector('.rail-next');
+    function step() { var c = rail.children[0]; return c ? c.getBoundingClientRect().width + 20 : 300; }
+    function upd() {
+      prev.disabled = rail.scrollLeft < 5;
+      next.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 5;
+    }
+    prev.addEventListener('click', function () { rail.scrollBy({ left: -step(), behavior: 'smooth' }); });
+    next.addEventListener('click', function () { rail.scrollBy({ left: step(), behavior: 'smooth' }); });
+    rail.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
+  });
+
   // project slideshows: autoplay, arrows, thumbnails, swipe, keyboard
   document.querySelectorAll('.slider').forEach(function (sl) {
     var track = sl.querySelector('.sl-track'), slides = sl.querySelectorAll('.slide');

@@ -8,7 +8,7 @@
 <meta property="og:title" content="Aditya Lingawar — Graduate Civil Engineer">
 <meta property="og:description" content="Structural, highways, drainage and geotechnical design portfolio.">
 <meta property="og:image" content="https://adityalingawar.com/assets/img/renders/Image8.jpg">
-<link rel="stylesheet" href="assets/css/site.css?v=7">
+<link rel="stylesheet" href="assets/css/site.css?v=9">
 </head>
 <body>
 <header class="nav" id="top">
@@ -98,7 +98,9 @@
   <div class="wrap">
     <h2 class="reveal">Projects</h2>
     <p class="lead reveal">Twelve engineering problems, from flood resilience and drainage to bridges, highways, geotechnics and low-carbon concrete. Each card opens a full case study with drawings, models, site photos and results.</p>
-    <div class="cards">
+    <div class="rail-wrap">
+    <button type="button" class="rail-btn rail-prev" aria-label="Previous projects">&#8249;</button>
+    <div class="cards rail" tabindex="0" aria-label="Projects, scroll sideways">
       <article class="card featured-card reveal">
         <p class="tag">Structural · Civil · BIM</p>
         <h3>NLD-DC-001 Industrial distribution centre</h3>
@@ -185,6 +187,9 @@
       </a>
       <!-- PROJECT-CARDS:END -->
     </div>
+    <button type="button" class="rail-btn rail-next" aria-label="Next projects">&#8250;</button>
+    </div>
+    <p class="rail-hint">Swipe or use the arrows to see all 12 projects.</p>
   </div>
 </section>
 
@@ -225,6 +230,6 @@
 </section>
 
 <footer class="foot">© 2026 Aditya Lingawar · Project work shown is academic or portfolio design, not for construction.</footer>
-<script src="assets/js/site.js?v=7"></script>
+<script src="assets/js/site.js?v=9"></script>
 </body>
 </html>
