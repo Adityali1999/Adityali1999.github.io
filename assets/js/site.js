@@ -30,11 +30,24 @@
   // home page project rail: arrow buttons scroll by one card
   document.querySelectorAll('.rail-wrap').forEach(function (w) {
     var rail = w.querySelector('.rail'), prev = w.querySelector('.rail-prev'), next = w.querySelector('.rail-next');
-    function step() { var c = rail.children[0]; return c ? c.getBoundingClientRect().width + 20 : 300; }
+    var dots = w.parentNode.querySelector('.rail-dots');
+    function gap() { return parseFloat(getComputedStyle(rail).columnGap) || 0; }
+    function step() { return rail.clientWidth + gap(); }
+    function pages() { return Math.max(1, Math.round((rail.scrollWidth + gap()) / step())); }
+    function buildDots() {
+      if (!dots) return; dots.innerHTML = '';
+      for (var k = 0; k < pages(); k++) (function (k) {
+        var b = document.createElement('button'); b.type = 'button';
+        b.addEventListener('click', function () { rail.scrollTo({ left: k * step(), behavior: 'smooth' }); });
+        dots.appendChild(b);
+      })(k);
+    }
     function upd() {
       prev.disabled = rail.scrollLeft < 5;
       next.disabled = rail.scrollLeft + rail.clientWidth > rail.scrollWidth - 5;
+      if (dots) { var cur = Math.round(rail.scrollLeft / step()); [].forEach.call(dots.children, function (b, j) { b.classList.toggle('on', j === cur); }); }
     }
+    window.addEventListener('resize', function () { buildDots(); upd(); }); buildDots();
     prev.addEventListener('click', function () { rail.scrollBy({ left: -step(), behavior: 'smooth' }); });
     next.addEventListener('click', function () { rail.scrollBy({ left: step(), behavior: 'smooth' }); });
     rail.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd); upd();
