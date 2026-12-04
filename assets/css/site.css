@@ -65,3 +65,25 @@ html,body{overflow-x:hidden}
 .two>*,.cv>*,.split>*,.cards>*,.kpis>*,.doc-grid>*,.steps>*{min-width:0}
 .btn{max-width:100%;overflow-wrap:anywhere;text-align:center}
 @media (max-width:480px){.wrap{padding:0 16px}.stats,.facts,.kpis{grid-template-columns:1fr}.num{font-size:34px}.gallery figure{flex-basis:88%}.gallery img{height:220px}.nav{padding:12px 16px}.hero-content{padding:110px 16px 70px}}
+/* project cards and project pages */
+a.card{display:block;text-decoration:none;color:inherit}
+.proj-card{padding:0;overflow:hidden}.proj-card>*:not(.thumb){margin-left:22px;margin-right:22px}
+.proj-card .thumb{display:block;width:100%;height:170px;object-fit:cover;background:var(--alt);margin-bottom:16px;transition:transform .5s}
+.proj-card:hover .thumb{transform:scale(1.04)}.proj-card .meta{margin-bottom:20px}
+.nav.solid{background:rgba(15,27,43,.96)}
+.proj-hero{padding:130px 0 56px}.proj-hero h1{font-size:clamp(32px,4.6vw,52px)}
+.proj-context{color:#b9c6d4;font-size:15px;margin:0}
+.proj-body{padding-top:56px}
+.proj-photo{margin:0 0 34px;border-radius:16px;overflow:hidden;background:var(--alt);border:1px solid var(--line)}
+.proj-photo img{display:block;width:100%;max-height:620px;object-fit:contain;background:#fff}
+.proj-photo figcaption{padding:10px 16px;font-size:14px;color:var(--muted)}
+.facts.light div{border-left-color:var(--accent)}.facts.light b{color:var(--navy2);font-size:24px}.facts.light span{color:var(--muted)}
+.two.top{align-items:start}.proj-body h3{color:var(--navy2);margin-top:22px}
+.ticks.dark-text li{color:var(--ink)}
+.limits{background:#fff8e8;border-left:3px solid var(--accent);padding:10px 14px;border-radius:6px;font-size:15px}
+table.data{width:100%;border-collapse:collapse;font-size:15px}
+table.data th,table.data td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+table.data th{background:var(--alt);color:var(--navy2)}
+.pager{display:flex;justify-content:space-between;gap:16px;margin:48px 0 10px;padding-top:22px;border-top:1px solid var(--line)}
+.pager a{text-decoration:none;color:var(--navy2);font-weight:600;max-width:48%}.pager a:hover{color:var(--accent)}
+@media (max-width:860px){.pager{flex-direction:column}.pager a{max-width:none}}
