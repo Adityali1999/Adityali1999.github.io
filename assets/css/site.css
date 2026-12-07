@@ -156,3 +156,21 @@ h2.sub{font-size:clamp(22px,2.6vw,30px);margin:48px 0 18px;color:var(--navy2)}
  .cards.rail .meta{font-size:11px!important;margin-bottom:12px!important}
  .cards.rail .featured-card{padding:14px}.cards.rail .featured-card p:not(.tag){font-size:13px}
 }
+
+/* layout 4: hero + grid with lightbox */
+.hg a{display:block;position:relative;overflow:hidden;border-radius:12px;background:#0b1522;color:#fff;text-decoration:none}
+.hg img{display:block;width:100%;object-fit:cover;transition:transform .5s}.hg a:hover img{transform:scale(1.04)}
+.hg-hero img{height:clamp(260px,52vh,520px)}
+.hg-cap{position:absolute;left:0;right:0;bottom:0;padding:44px 18px 16px;font-size:16px;font-weight:600;background:linear-gradient(180deg,rgba(11,21,34,0),rgba(11,21,34,.88))}
+.hg-count{position:absolute;top:12px;right:12px;background:rgba(15,27,43,.75);padding:4px 11px;border-radius:12px;font-size:13px}
+.hg-grid{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:10px;margin-top:10px}
+.hg-tile img{height:130px}.hg-hidden{display:none!important}
+.hg-more{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:700;background:rgba(11,21,34,.62)}
+@media (max-width:600px){.hg-hero img{height:250px}.hg-grid{grid-template-columns:repeat(2,1fr)}.hg-tile img{height:110px}.hg-cap{font-size:14px;padding:30px 14px 12px}}
+.lb{position:fixed;inset:0;z-index:999;background:rgba(6,12,20,.94);display:none;align-items:center;justify-content:center;flex-direction:column}
+.lb.open{display:flex}.lb img{max-width:92vw;max-height:80vh;object-fit:contain}
+.lb p{color:#dfe6ee;margin:14px 20px 0;font-size:15px;text-align:center;max-width:900px}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:28px;cursor:pointer}
+.lb .lb-x{top:16px;right:16px;font-size:22px}.lb .lb-p{left:16px;top:50%}.lb .lb-n{right:16px;top:50%}
+.lb .lb-c{position:absolute;top:24px;left:24px;color:#fff;font-size:14px}
+.hg-contain img{object-fit:contain;background:#fff;padding:10px 10px 50px}.hg-contain:hover img{transform:none}
