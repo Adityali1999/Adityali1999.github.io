@@ -26,8 +26,9 @@ p{margin:0 0 1em}
 .site-head{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
 .wordmark{color:var(--ink);text-decoration:none;line-height:1.15}
-.wordmark b{display:block;font-size:17px;letter-spacing:.06em;text-transform:uppercase}
-.wordmark span{display:block;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.wordmark b{display:block;font-size:22px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+@media (max-width:520px){.wordmark b{font-size:18px}}
+.wordmark span{display:block;font-size:14px;margin-top:2px;color:var(--muted);letter-spacing:.02em}
 .menu{display:flex;gap:30px}
 .menu a{color:var(--ink);text-decoration:none;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
 .menu a:hover,.menu a[aria-current]{border-bottom-color:var(--accent);color:var(--ink)}
